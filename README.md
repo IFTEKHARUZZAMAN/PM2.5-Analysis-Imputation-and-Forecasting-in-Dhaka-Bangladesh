@@ -1,3 +1,4 @@
+Preprint https://ssrn.com/abstract=5843842 
 <div align="center">
 
 > Research Portfolio Project | Environmental Statistics | Time Series Analysis | Machine Learning
